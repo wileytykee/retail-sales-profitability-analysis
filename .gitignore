@@ -1,0 +1,22 @@
+# Office temporary and lock files
+~$*
+*.tmp
+*.bak
+
+# Local working and validation artifacts
+work/
+*.log
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local archive retained for recovery, not part of the portfolio upload
+99 - Archive/
+
+# Replaced Word drafts; final reviewed files use the _FINAL suffix
+05 - Final Report/*_Updated.docx
+05 - Final Report/Retail_Sales_Analysis_Report_2026-11-29.docx
+05 - Final Report/Retail_Sales_Interview_Study_Guide.docx

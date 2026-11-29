@@ -1,0 +1,60 @@
+# Recruiter Readiness Checklist
+
+Use this checklist to confirm that the repository is easy to review, the analysis is reproducible, and every claim can be defended in an interview.
+
+**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The Executive Overview still has overlapping visuals, and Excel scope, chart checks, source-use terms, and GitHub publishing remain open.
+
+## Project story
+
+- [x] State a specific business question and explain why it matters.
+- [x] Identify the dataset as fictional Sample Superstore training data.
+- [x] Explain that each Orders row is an order line, not a whole order.
+- [x] Describe the analysis from source review through recommendations.
+- [x] Separate measured facts from hypotheses and recommendations.
+
+## Data and analysis
+
+- [x] Document the source tables, row counts, distinct order count, and date range.
+- [x] Document missing-value, duplicate, key, date, discount, and return-match checks.
+- [x] Explain why repeated Order ID and Product ID pairs were retained for review.
+- [x] Identify and handle the 553 rows after the November 24, 2026 as-of date.
+- [x] Define sales, profit, margin, orders, average order value, and return rate.
+- [x] Recalculate the documented cutoff totals from the cleaned CSVs.
+- [x] Explain the 11 repeated order/product pairs, document the two identical-looking pairs and their hypothetical total impact, and retain them without unsupported deletion.
+- [x] Verify that the Excel Project Summary formulas and cached results tie to the full cleaned CSV totals; document that the workbook is full-period and the dashboard is cutoff-only.
+
+## Power BI dashboard
+
+- [x] Reconcile the Snapshot View KPI cards to the documented cutoff: $2.22M sales, $281.36K profit, 4,835 distinct orders, and 12.69% margin. Values are rounded except the order count.
+- [x] Apply a report-wide date filter through November 24, 2026; the README and study guide document the reporting scope.
+- [x] Hide the two overlaid duplicate Daily Sales Trend visuals on Snapshot View; one remains visible.
+- [ ] Confirm that each page has a clear title, useful filters, readable labels, and no empty or redundant pages.
+- [x] Apply the report-wide date filter so the historical date axis excludes dates after November 24, 2026.
+- [ ] Reconcile every KPI and chart to the appropriate cleaned source calculation.
+- [ ] Save the final `.pbix` and capture a clean overview screenshot for the README.
+
+## Presentation and access
+
+- [x] Include a concise README with project scope, methods, findings, and limitations.
+- [x] Include a recruiter checklist and a detailed interview study guide.
+- [x] Provide a resume summary that avoids unsupported claims.
+- [x] Correct the malformed Excel workbook filename and clearly identify the intended workbook.
+- [x] Remove or archive redundant working copies so the top-level project is easy to navigate.
+- [x] Verify the final report and interview guide against documented figures and visually review the saved Word layouts.
+- [ ] Add refresh instructions that work after a recruiter downloads the repository; do not rely on a personal OneDrive path.
+- [ ] Confirm the repository contains no credentials, private source files, or personal documents.
+
+## GitHub publishing
+
+- [x] Initialize version control, stage the reviewed 16-file portfolio list, and exclude the local archive.
+- [ ] Confirm that the sample dataset may be redistributed with the project and include its source attribution.
+- [x] Add a suitable `.gitignore`; keep temporary files and the local archive out of the repository.
+- [ ] Create a public portfolio repository with a clear name and description.
+- [ ] Push the project and verify that the README, report files, and Power BI download link render correctly.
+- [ ] Test the published download instructions from a clean copy of the repository.
+
+## Completion standard
+
+Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+
+

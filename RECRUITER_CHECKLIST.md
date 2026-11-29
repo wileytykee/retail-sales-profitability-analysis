@@ -2,7 +2,7 @@
 
 Use this checklist to confirm that the repository is easy to review, the analysis is reproducible, and every claim can be defended in an interview.
 
-**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The Executive Overview still has overlapping visuals, and Excel scope, chart checks, source-use terms, and GitHub publishing remain open.
+**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. A public repository now exists at [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis), and project files have been uploaded to their documented folders. The README now contains download and refresh steps. Remaining work is: repair and review the report pages, reconcile every chart, capture an overview image, test refresh from a clean download, and settle dataset reuse terms. The report is still in progress and should not yet be described as fully portfolio-ready.
 
 ## Project story
 
@@ -28,10 +28,10 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Reconcile the Snapshot View KPI cards to the documented cutoff: $2.22M sales, $281.36K profit, 4,835 distinct orders, and 12.69% margin. Values are rounded except the order count.
 - [x] Apply a report-wide date filter through November 24, 2026; the README and study guide document the reporting scope.
 - [x] Hide the two overlaid duplicate Daily Sales Trend visuals on Snapshot View; one remains visible.
-- [ ] Confirm that each page has a clear title, useful filters, readable labels, and no empty or redundant pages.
+- [ ] Confirm that each page has a clear title, useful filters, readable labels, and no empty or redundant pages. The Executive Overview is known to have overlapping visuals.
 - [x] Apply the report-wide date filter so the historical date axis excludes dates after November 24, 2026.
 - [ ] Reconcile every KPI and chart to the appropriate cleaned source calculation.
-- [ ] Save the final `.pbix` and capture a clean overview screenshot for the README.
+- [ ] Capture a clean overview screenshot for the README. The `.pbix` is saved and included in the repository.
 
 ## Presentation and access
 
@@ -41,16 +41,16 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Correct the malformed Excel workbook filename and clearly identify the intended workbook.
 - [x] Remove or archive redundant working copies so the top-level project is easy to navigate.
 - [x] Verify the final report and interview guide against documented figures and visually review the saved Word layouts.
-- [ ] Add refresh instructions that work after a recruiter downloads the repository; do not rely on a personal OneDrive path.
-- [ ] Confirm the repository contains no credentials, private source files, or personal documents.
+- [x] Add download and refresh instructions with repository-relative file locations; clean-copy refresh testing is tracked separately below.
+- [x] Scan reviewed text and project files for credentials; no credential patterns were found. The public dataset is fictional Sample Superstore training data.
 
 ## GitHub publishing
 
-- [x] Initialize version control, stage the reviewed 16-file portfolio list, and exclude the local archive.
+- [x] Initialize version control, create a local commit with the reviewed 17-file portfolio list, and exclude the local archive.
 - [ ] Confirm that the sample dataset may be redistributed with the project and include its source attribution.
 - [x] Add a suitable `.gitignore`; keep temporary files and the local archive out of the repository.
-- [ ] Create a public portfolio repository with a clear name and description.
-- [ ] Push the project and verify that the README, report files, and Power BI download link render correctly.
+- [x] Create a public portfolio repository with a clear name and description: [retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis).
+- [x] Upload the project files and verify that the README renders and the report, study guide, workbook, data, and Power BI files appear in their folders.
 - [ ] Test the published download instructions from a clean copy of the repository.
 
 ## Completion standard

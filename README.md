@@ -73,9 +73,19 @@ The archived folder retains superseded working copies for recovery and is intent
 
 ### Refresh notes
 
-The Excel workbook uses formulas and PivotTables against its embedded Orders, People, and Returns sheets. Its analysis covers the full source period. The formulas reference fixed row ranges through row 10,195, so extend those ranges and refresh PivotTables if the row count changes.
+#### Power BI (after downloading the repository)
 
-The Power BI file currently contains an imported model and a saved report-wide date filter. A clean-copy refresh workflow has not yet been verified. If Power BI requests a source path, use Transform data to inspect each query source, point it to the repository’s `02 - Clean Data` CSV files, apply changes, refresh, and verify the cutoff KPIs again. The PBIX should not depend on a personal OneDrive path.
+1. Download the repository from GitHub using **Code → Download ZIP**, then extract the folder.
+2. Open `04 - Dashboard/Retail_Sales_Profitability_Analysis.pbix` in Power BI Desktop.
+3. If Power BI reports that a source cannot be found, open **Home → Transform data → Data source settings**. Select each file source and choose **Change Source** (or open the query's **Source** step) to point to the matching CSV in the extracted `02 - Clean Data` folder. Keep the supplied Orders, People, and Returns tables paired with their corresponding cleaned files.
+4. Choose **Close & Apply**, then **Refresh**. Review the report-wide Order Date filter and confirm its end date is November 24, 2026.
+5. Recheck the Snapshot View cards against the cutoff table above: $2,216,976.62 sales, $281,358.67 profit, 4,835 orders, and 12.69% margin (display rounding may differ).
+
+The report uses an imported model. The source location after a download should be the extracted repository's relative project folder, not the author's OneDrive path. This workflow is documented but has not yet been tested from a clean download.
+
+#### Excel
+
+Open `03 - Excel Analysis/Retail_Sales_Analysis.xlsx`. It contains embedded Orders, People, and Returns sheets. Its Project Summary intentionally uses the **full source period**, not the dashboard's cutoff. If replacing the data with a different row count, extend the fixed formula ranges (currently through row 10,195), refresh the PivotTables, and reconcile the updated totals before reporting them.
 
 ## Data source
 

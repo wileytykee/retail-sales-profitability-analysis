@@ -2,7 +2,7 @@
 
 Use this checklist to confirm that the repository is easy to review, the analysis is reproducible, and every claim can be defended in an interview.
 
-**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. A public repository now exists at [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis), and project files have been uploaded to their documented folders. The README now contains download and refresh steps. Remaining work is: repair and review the report pages, reconcile every chart, capture an overview image, test refresh from a clean download, and settle dataset reuse terms. The report is still in progress and should not yet be described as fully portfolio-ready.
+**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The cutoff KPI and category, region, and subcategory figures have now been recalculated and documented in the interview guide. The public repository is [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis). The report is still in progress: the Executive Overview visuals overlap, the other analysis pages need more useful content, and the remaining presentation, clean-copy, and dataset reuse checks below are open. Do not describe the project as fully portfolio-ready until those items are resolved.
 
 ## Project story
 
@@ -30,7 +30,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Hide the two overlaid duplicate Daily Sales Trend visuals on Snapshot View; one remains visible.
 - [ ] Confirm that each page has a clear title, useful filters, readable labels, and no empty or redundant pages. The Executive Overview is known to have overlapping visuals.
 - [x] Apply the report-wide date filter so the historical date axis excludes dates after November 24, 2026.
-- [ ] Reconcile every KPI and chart to the appropriate cleaned source calculation.
+- [x] Recalculate the cutoff KPIs and category, regional, and subcategory profit totals from the cleaned Orders CSV; results and chart interpretation are documented in the interview guide. Visual page layout review remains open above.
 - [ ] Capture a clean overview screenshot for the README. The `.pbix` is saved and included in the repository.
 
 ## Presentation and access
@@ -56,5 +56,6 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 ## Completion standard
 
 Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+
 
 

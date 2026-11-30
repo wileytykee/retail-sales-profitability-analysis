@@ -53,7 +53,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 ## GitHub publishing
 
 - [x] Initialize version control, create a local commit with the reviewed 17-file portfolio list, and exclude the local archive.
-- [ ] Confirm that the sample dataset may be redistributed with the project and include its source attribution.
+- [ ] Confirm that the source terms permit redistribution of the Sample Superstore workbook and derived data. Source attribution is included; the Tableau Sample Data page does not specify redistribution rights.
 - [x] Add a suitable `.gitignore`; keep temporary files and the local archive out of the repository.
 - [x] Create a public portfolio repository with a clear name and description: [retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis).
 - [x] Upload the project files and verify that the README renders and the report, study guide, workbook, data, and Power BI files appear in their folders.
@@ -62,6 +62,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 ## Completion standard
 
 Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+
 
 
 

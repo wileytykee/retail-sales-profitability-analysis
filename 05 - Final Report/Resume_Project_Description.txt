@@ -1,0 +1,5 @@
+Retail Sales and Profitability Analysis (Excel, Power BI)
+Analyzed 10,194 order-line records from the fictional Sample Superstore dataset; reviewed data quality, prepared separate Orders, People, and Returns tables, and documented a November 24, 2026 reporting cutoff for 553 later-dated rows. Compared category, sub-category, region, segment, discount, and returns performance; identified weak Furniture margins, losses in Tables and Bookcases, and a Central-West profitability gap. Reconciled written findings to cleaned CSV calculations and translated them into investigation-focused business recommendations.
+
+Power BI Snapshot KPI cards reconcile to the November 24, 2026 cutoff. Two duplicate trend visuals are hidden; the Executive Overview page still needs a layout cleanup before presenting the full report as finished.
+

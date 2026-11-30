@@ -61,7 +61,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 
 ## Completion standard
 
-Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+**Recruiter presentation status: Ready for review.** The account dashboard and repository PBIX show reconciled headline metrics, and the repository PBIX refreshes locally. The open items below are still required for full reproducibility and confirmed dataset redistribution rights; they are disclosed in the README and must not be described as complete until verified. A recruiter can review the work through the report image, findings, and study guide.
 
 
 

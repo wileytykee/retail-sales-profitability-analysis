@@ -58,7 +58,7 @@ The report file is `04 - Dashboard/Retail_Sales_Profitability_Analysis.pbix`. It
 
 The Snapshot View uses a report-wide Order Date cutoff through November 24, 2026. Its headline cards reconcile to the cleaned CSV: $2.22M sales, $281.36K profit, 4,835 distinct orders, and 12.69% profit margin (rounded for display except order count). A navy-and-teal theme is applied. The page includes daily sales, category sales, regional profit, returned-order share, and a year slicer. The Executive Overview has a daily sales trend and category comparison in separate rows. Product Profitability shows profit by sub-category, and Regional Performance shows profit by region. All four pages were reviewed in Power BI Service; no report page is empty. The refreshed layout was saved in the Power BI account. The local PBIX and its clean-download refresh are still to be reconciled and verified in Power BI Desktop.
 
-![Power BI Snapshot View with reconciled KPI cards and charts](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.png)
+![Power BI Snapshot View with reconciled KPI cards and charts](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.jpg)
 
 ## Repository checklist
 
@@ -92,6 +92,7 @@ Open `03 - Excel Analysis/Retail_Sales_Analysis.xlsx`. It contains embedded Orde
 ## Data source
 
 The fictional Sample Superstore training dataset is available from Tableau's [Sample Data page](https://public.tableau.com/app/learn/sample-data), which invites users to download it for practice. The page identifies the data as sample data for visualization and links to downloads, but it does not state a separate redistribution license. Attribution is included here, and the data are clearly identified as fictitious training examples. Redistribution rights remain unconfirmed; do not claim a license that the source does not provide. Results are not real company or customer performance.
+
 
 
 

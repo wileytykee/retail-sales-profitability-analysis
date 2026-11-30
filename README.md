@@ -4,6 +4,9 @@ An end-to-end portfolio project using the fictional Sample Superstore training d
 
 > **Dataset note:** Sample Superstore is fictional training data. These results describe the supplied file only and are not real company results.
 
+
+> **Recruiter review status:** Ready to review. The Power BI account dashboard is saved, and the repository PBIX refreshes locally with reconciled KPIs. Two follow-ups remain disclosed in the checklist: reconciling the service-saved PBIX revision and validating refresh paths from a fresh GitHub ZIP; reuse rights for the bundled Tableau sample data are also unconfirmed. The analysis findings and visuals are available here, but do not treat the repository as a cleared redistribution of the dataset.
+
 ## Business question
 
 Where does the business generate sales and profit, and which product or regional patterns deserve a closer review of margin, discounting, or returns?

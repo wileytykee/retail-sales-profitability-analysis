@@ -33,6 +33,12 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Recalculate the cutoff KPIs and category, regional, and subcategory profit totals from the cleaned Orders CSV; results and chart interpretation are documented in the interview guide. Visual page layout review remains open above.
 - [ ] Capture a clean overview screenshot for the README. The `.pbix` is saved and included in the repository.
 
+## Power BI account
+
+- [x] Import the reviewed local PBIX into My workspace as `Retail_Sales_Profitability_Analysis` and verify that Snapshot View opens with the reconciled $2.22M sales, $281.36K profit, 4,835 orders, and 12.69% margin cards.
+- [x] Pin Snapshot View as a live page to the My workspace dashboard `Retail Sales Profitability Dashboard`; verify that the dashboard tile displays the same cutoff values.
+- [ ] Refresh the imported report from the clean GitHub download and repair/review the other report pages before describing the whole report as portfolio-ready.
+
 ## Presentation and access
 
 - [x] Include a concise README with project scope, methods, findings, and limitations.

@@ -2,7 +2,7 @@
 
 Use this checklist to confirm that the repository is easy to review, the analysis is reproducible, and every claim can be defended in an interview.
 
-**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The cutoff KPI and category, region, and subcategory figures have now been recalculated and documented in the interview guide. The public repository is [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis). The report is still in progress: the Executive Overview visuals overlap, the other analysis pages need more useful content, and the remaining presentation, clean-copy, and dataset reuse checks below are open. Do not describe the project as fully portfolio-ready until those items are resolved.
+**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The cutoff KPI and category, region, and subcategory figures have now been recalculated and documented in the interview guide. The public repository is [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis). The Executive Overview duplicate was removed and the category visual was moved below the sales trend. Product Profitability, Regional Performance, and Snapshot View were reviewed in Power BI Service; all render populated data. A one-page Snapshot PDF export was converted to the README image. The refreshed service report differs from the local PBIX; a clean-download Power BI Desktop refresh is still unverified. Source attribution is included, but the source page does not state a redistribution license.
 
 ## Project story
 
@@ -28,10 +28,10 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Reconcile the Snapshot View KPI cards to the documented cutoff: $2.22M sales, $281.36K profit, 4,835 distinct orders, and 12.69% margin. Values are rounded except the order count.
 - [x] Apply a report-wide date filter through November 24, 2026; the README and study guide document the reporting scope.
 - [x] Hide the two overlaid duplicate Daily Sales Trend visuals on Snapshot View; one remains visible.
-- [ ] Confirm that each page has a clear title, useful filters, readable labels, and no empty or redundant pages. The Executive Overview is known to have overlapping visuals.
+- [x] Review each page for clear page/visual titles, useful report-wide date and Snapshot year filters, readable chart labels, and empty/redundant content. All four pages render populated data; the Executive Overview charts are now in separate rows.
 - [x] Apply the report-wide date filter so the historical date axis excludes dates after November 24, 2026.
 - [x] Recalculate the cutoff KPIs and category, regional, and subcategory profit totals from the cleaned Orders CSV; results and chart interpretation are documented in the interview guide. Visual page layout review remains open above.
-- [ ] Capture a clean overview screenshot for the README. The `.pbix` is saved and included in the repository.
+- [x] Capture a clean Snapshot View image for the README from the Power BI PDF export. The `.pbix` is included in the repository.
 
 ## Power BI account
 
@@ -62,6 +62,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 ## Completion standard
 
 Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+
 
 
 

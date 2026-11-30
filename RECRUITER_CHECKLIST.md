@@ -51,7 +51,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Add a suitable `.gitignore`; keep temporary files and the local archive out of the repository.
 - [x] Create a public portfolio repository with a clear name and description: [retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis).
 - [x] Upload the project files and verify that the README renders and the report, study guide, workbook, data, and Power BI files appear in their folders.
-- [ ] Test the published download instructions from a clean copy of the repository.
+- [x] Downloaded a fresh published ZIP and verified its project folders and referenced guide, workbook, and PBIX paths against the README. A full Power BI Desktop source refresh from the extracted folder remains untested.
 
 ## Completion standard
 

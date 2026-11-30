@@ -37,7 +37,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 
 - [x] Import the reviewed local PBIX into My workspace as `Retail_Sales_Profitability_Analysis` and verify that Snapshot View opens with the reconciled $2.22M sales, $281.36K profit, 4,835 orders, and 12.69% margin cards.
 - [x] Pin Snapshot View as a live page to the My workspace dashboard `Retail Sales Profitability Dashboard`; verify that the dashboard tile displays the same cutoff values.
-- [ ] Refresh the imported report from the clean GitHub download and repair/review the other report pages before describing the whole report as portfolio-ready.
+- [ ] Reconcile the saved Power BI Service revision with the repository PBIX and open a fresh GitHub ZIP in Power BI Desktop. Confirm all three CSV sources resolve and the Snapshot KPIs remain reconciled after refresh. The Service PBIX is saved locally at 04 - Dashboard/Retail_Sales_Profitability_Analysis_Service_Updated.pbix; Desktop still has the older file open, so the repository PBIX has not yet been replaced.
 
 ## Presentation and access
 
@@ -62,6 +62,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 ## Completion standard
 
 Mark the project portfolio-ready only when each artifact clearly states its reporting scope, dashboard pages are polished and reconciled, source-use terms are addressed, and a clean GitHub copy can be opened without access to the author's OneDrive. Keep any remaining limitations visible and explainable.
+
 
 
 

@@ -81,7 +81,7 @@ The archived folder retains superseded working copies for recovery and is intent
 4. Choose **Close & Apply**, then **Refresh**. Review the report-wide Order Date filter and confirm its end date is November 24, 2026.
 5. Recheck the Snapshot View cards against the cutoff table above: $2,216,976.62 sales, $281,358.67 profit, 4,835 orders, and 12.69% margin (display rounding may differ).
 
-The report uses an imported model. The source location after a download should be the extracted repository's relative project folder, not the author's OneDrive path. This workflow is documented but has not yet been tested from a clean download.
+The report uses an imported model. The source location after a download should be the extracted repository's project folder, not the author's OneDrive path. I verified the published archive and the file paths in these instructions from a fresh download. A full Power BI Desktop source refresh from that extracted folder still needs to be tested.
 
 #### Excel
 
@@ -90,5 +90,6 @@ Open `03 - Excel Analysis/Retail_Sales_Analysis.xlsx`. It contains embedded Orde
 ## Data source
 
 The fictional Sample Superstore training dataset is available from Tableau's [Sample Data page](https://public.tableau.com/app/learn/sample-data), which invites users to download it for practice. The page does not state a separate redistribution license. Attribution is included here, and the data are clearly identified as fictitious training examples. Confirm the reuse terms before redistributing the source workbook or derived data. Results are not real company or customer performance.
+
 
 

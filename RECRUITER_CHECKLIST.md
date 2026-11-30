@@ -2,7 +2,7 @@
 
 Use this checklist to confirm that the repository is easy to review, the analysis is reproducible, and every claim can be defended in an interview.
 
-**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The cutoff KPI and category, region, and subcategory figures have now been recalculated and documented in the interview guide. The public repository is [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis). The Executive Overview duplicate was removed and the category visual was moved below the sales trend. Product Profitability, Regional Performance, and Snapshot View were reviewed in Power BI Service; all render populated data. A one-page Snapshot PDF export was converted to the README image. The refreshed service report differs from the local PBIX; a clean-download Power BI Desktop refresh is still unverified. Source attribution is included, but the source page does not state a redistribution license.
+**Current review status (Nov 29, 2026):** The Snapshot View uses the November 24 cutoff and a navy/teal theme. Its four headline cards reconcile to the cleaned CSVs. Two overlaid trend duplicates are hidden. Review found 11 repeated order/product pairs, including two identical-looking pairs with distinct Row IDs; the rows remain included and their impact is documented. The cutoff KPI and category, region, and subcategory figures have now been recalculated and documented in the interview guide. The public repository is [wileytykee/retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis). The Executive Overview duplicate was removed and the category visual was moved below the sales trend. Product Profitability, Regional Performance, and Snapshot View were reviewed in Power BI Service; all render populated data. A one-page Snapshot PDF export was converted to the README image. The saved Service_Updated PBIX was opened in Power BI Desktop and refreshed successfully: all three cleaned CSV queries loaded without errors, and Snapshot View retained the $2.22M sales, $281.36K profit, 4,835 orders, and 12.69% margin cards. This verifies the service-saved copy, not the older PBIX currently in GitHub; a fresh GitHub ZIP has not yet been refreshed in Desktop. Tableau's official site terms do not provide a clear redistribution grant for this dataset, so the rights checkpoint remains open.
 
 ## Project story
 
@@ -37,7 +37,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 
 - [x] Import the reviewed local PBIX into My workspace as `Retail_Sales_Profitability_Analysis` and verify that Snapshot View opens with the reconciled $2.22M sales, $281.36K profit, 4,835 orders, and 12.69% margin cards.
 - [x] Pin Snapshot View as a live page to the My workspace dashboard `Retail Sales Profitability Dashboard`; verify that the dashboard tile displays the same cutoff values.
-- [ ] Reconcile the saved Power BI Service revision with the repository PBIX and open a fresh GitHub ZIP in Power BI Desktop. Confirm all three CSV sources resolve and the Snapshot KPIs remain reconciled after refresh. The Service PBIX is saved locally at 04 - Dashboard/Retail_Sales_Profitability_Analysis_Service_Updated.pbix; Desktop still has the older file open, so the repository PBIX has not yet been replaced.
+- [ ] Reconcile the saved Power BI Service revision with the repository PBIX and open a fresh GitHub ZIP in Power BI Desktop. Confirm all three CSV sources resolve and the Snapshot KPIs remain reconciled after refresh. The Service PBIX is saved locally at 04 - Dashboard/Retail_Sales_Profitability_Analysis_Service_Updated.pbix. Its three cleaned CSV queries refreshed successfully and its Snapshot KPIs remained reconciled. The older repository PBIX has not been replaced, and the GitHub ZIP itself still needs the Desktop refresh check.
 
 ## Presentation and access
 
@@ -57,7 +57,7 @@ Use this checklist to confirm that the repository is easy to review, the analysi
 - [x] Add a suitable `.gitignore`; keep temporary files and the local archive out of the repository.
 - [x] Create a public portfolio repository with a clear name and description: [retail-sales-profitability-analysis](https://github.com/wileytykee/retail-sales-profitability-analysis).
 - [x] Upload the project files and verify that the README renders and the report, study guide, workbook, data, and Power BI files appear in their folders.
-- [x] Downloaded a fresh published ZIP and verified its project folders and referenced guide, workbook, and PBIX paths against the README. A full Power BI Desktop source refresh from the extracted folder remains untested.
+- [x] Downloaded a fresh published ZIP and verified its project folders and referenced guide, workbook, and PBIX paths against the README. A refresh of the clean GitHub ZIP in Power BI Desktop remains untested.
 
 ## Completion standard
 

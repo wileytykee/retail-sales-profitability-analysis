@@ -2,7 +2,7 @@
 
 ## Source and grain
 
-Source: `01 - Raw Data/sample_-_superstore.xls`, with `Orders`, `People`, and `Returns` sheets. Orders is at product-line grain: one row represents one product line, and Order ID can therefore repeat across several rows. The cleaned Orders table contains 10,194 rows, 5,111 distinct orders, 9,994 U.S. rows, and 200 Canadian rows.
+Source: Tableau Sample Superstore workbook, with `Orders`, `People`, and `Returns` sheets. Orders is at product-line grain: one row represents one product line, and Order ID can therefore repeat across several rows. The cleaned Orders table contains 10,194 rows, 5,111 distinct orders, 9,994 U.S. rows, and 200 Canadian rows.
 
 ## Checks recorded in the audit
 
@@ -27,7 +27,7 @@ Source: `01 - Raw Data/sample_-_superstore.xls`, with `Orders`, `People`, and `R
 
 ## Reconciled totals
 
-Calculated from `Superstore_Orders_Clean.csv` and `Superstore_Returns_Clean.csv`:
+Calculated from the cleaned Orders and Returns tables.
 
 | Measure | Full cleaned file | Through 2026-11-24 |
 |---|---:|---:|
@@ -40,10 +40,3 @@ Calculated from `Superstore_Orders_Clean.csv` and `Superstore_Returns_Clean.csv`
 | Return rate | 5.79% | 5.71% |
 
 Return rate is distinct returned orders divided by distinct orders in the same period. The cutoff contains 276 returned orders; 20 returned orders in the full file are dated after November 24, 2026.
-
-## Output files
-
-- `Superstore_Orders_Clean.csv`
-- `Superstore_People_Clean.csv`
-- `Superstore_Returns_Clean.csv`
-- `cleaning_analysis.json`

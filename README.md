@@ -12,13 +12,9 @@ Where does the business generate sales and profit, and which product or regional
 
 ## Project contents
 
-| Folder | Contents |
-|---|---|
-| `01 - Raw Data` | Original Superstore workbook with Orders, People, and Returns sheets |
-| `02 - Clean Data` | Prepared CSV tables, cleaning decisions, and the audit summary |
-| `03 - Excel Analysis` | [Retail_Sales_Analysis.xlsx](03%20-%20Excel%20Analysis/Retail_Sales_Analysis.xlsx) |
-| `04 - Dashboard` | Power BI report (`.pbix`) |
-| Final Report | [Findings report](05%20-%20Final%20Report/Retail_Sales_Analysis_Report_2026-11-29_FINAL.docx) and [business recommendations](05%20-%20Final%20Report/Business_Insights_and_Recommendations.md) |
+- [Power BI dashboard preview](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.jpg)
+- [Findings report](05%20-%20Final%20Report/Retail_Sales_Analysis_Report_2026-11-29_FINAL.docx) and [business recommendations](05%20-%20Final%20Report/Business_Insights_and_Recommendations.md)
+- [Data cleaning and validation notes](02%20-%20Clean%20Data/Cleaning_Decisions.md)
 
 ## Workflow
 
@@ -56,8 +52,6 @@ The cutoff metrics are calculated from order dates on or before November 24, 202
 
 ## Power BI report
 
-The report file is `04 - Dashboard/Retail_Sales_Profitability_Analysis.pbix`. It contains Executive Overview, Product Profitability, Regional Performance, and Snapshot View pages.
-
 The Snapshot View shows sales, profit, distinct orders, and profit margin through November 24, 2026. It also includes daily sales, sales by category, profit by region, returned-order share, and a year slicer.
 
 ![Power BI Snapshot View with reconciled KPI cards and charts](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.jpg)
@@ -67,31 +61,6 @@ The Snapshot View shows sales, profit, distinct orders, and profit margin throug
 Data quality review, Excel analysis, data preparation, dimensional modeling concepts, Power BI report design, KPI definition, reconciliation, and evidence-based business communication.
 
 
-## Portfolio handoff
-
-Start with the dashboard preview and findings report. The PBIX includes an imported model, and the cleaned CSVs are included for review.
-
-### Refresh notes
-
-#### Power BI (after downloading the repository)
-
-1. Download the repository from GitHub using **Code → Download ZIP**, then extract the folder.
-2. Open `04 - Dashboard/Retail_Sales_Profitability_Analysis.pbix` in Power BI Desktop.
-3. If Power BI reports that a source cannot be found, open **Home → Transform data → Data source settings**. Select each file source and choose **Change Source** (or open the query's **Source** step) to point to the matching CSV in the extracted `02 - Clean Data` folder. Keep the supplied Orders, People, and Returns tables paired with their corresponding cleaned files.
-4. Choose **Close & Apply**, then **Refresh**. Review the report-wide Order Date filter and confirm its end date is November 24, 2026.
-5. Recheck the Snapshot View cards against the cutoff table above: $2,216,976.62 sales, $281,358.67 profit, 4,835 orders, and 12.69% margin (display rounding may differ).
-
-The published PBIX retains its original source paths. Reconnect Orders, People, and Returns to the extracted folder before refreshing. This procedure was verified in Power BI Desktop.
-
-#### Excel
-
-Open `03 - Excel Analysis/Retail_Sales_Analysis.xlsx`. It contains embedded Orders, People, and Returns sheets. Its Project Summary intentionally uses the **full source period**, not the dashboard's cutoff. If replacing the data with a different row count, extend the fixed formula ranges (currently through row 10,195), refresh the PivotTables, and reconcile the updated totals before reporting them.
-
 ## Data source
 
-The fictional Sample Superstore training dataset is available from Tableau's [Sample Data page](https://public.tableau.com/app/learn/sample-data), which invites users to download it for practice. The page identifies the data as sample data for visualization and links to downloads, but it does not grant redistribution rights. Tableau's [Site Usage Agreement](https://www.tableau.com/tos) says content from the service may not be used unless Salesforce or the owner grants permission, or use is otherwise permitted by law. Attribution is included here, but that is not a redistribution license. Rights to redistribute the workbook and derived data remain unconfirmed; do not claim a license that the source does not provide. Results are not real company or customer performance.
-
-
-
-
-
+This public case study contains aggregate findings and a static Power BI preview. The working Excel and Power BI files were used to build and validate the analysis. Tableau provides the fictional Superstore data for practice through its [Sample Data page](https://public.tableau.com/app/resources/sample-data).

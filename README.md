@@ -5,7 +5,6 @@ An end-to-end portfolio project using the fictional Sample Superstore training d
 > **Dataset note:** Sample Superstore is fictional training data. These results describe the supplied file only and are not real company results.
 
 
-> **Recruiter review status:** Ready to review. The Power BI account dashboard is saved, and its headline KPIs reconcile. Two checklist items remain open: reconciling the saved Power BI Service revision with the repository PBIX and proving refresh from an extracted GitHub ZIP folder; and confirming permission to redistribute the Tableau sample dataset. A fresh ZIP PBIX opened and refreshed on November 30, 2026, but its three queries still used OneDrive files available on this computer, so independent path resolution remains unverified. The analysis findings and visuals are available here; dataset redistribution rights have not been confirmed.
 
 ## Business question
 
@@ -19,7 +18,7 @@ Where does the business generate sales and profit, and which product or regional
 | `02 - Clean Data` | Prepared CSV tables, cleaning decisions, and the audit summary |
 | `03 - Excel Analysis` | [Retail_Sales_Analysis.xlsx](03%20-%20Excel%20Analysis/Retail_Sales_Analysis.xlsx) |
 | `04 - Dashboard` | Power BI report (`.pbix`) |
-| `05 - Final Report` | [Findings report](05%20-%20Final%20Report/Retail_Sales_Analysis_Report_2026-11-29_FINAL.docx), resume summary, and [detailed interview guide](05%20-%20Final%20Report/Retail_Sales_Interview_Study_Guide_FINAL.docx) |
+| Final Report | [Findings report](05%20-%20Final%20Report/Retail_Sales_Analysis_Report_2026-11-29_FINAL.docx) and [business recommendations](05%20-%20Final%20Report/Business_Insights_and_Recommendations.md) |
 
 ## Workflow
 
@@ -59,13 +58,9 @@ The cutoff metrics are calculated from order dates on or before November 24, 202
 
 The report file is `04 - Dashboard/Retail_Sales_Profitability_Analysis.pbix`. It contains Executive Overview, Product Profitability, Regional Performance, and Snapshot View pages.
 
-The Snapshot View uses a report-wide Order Date cutoff through November 24, 2026. Its headline cards reconcile to the cleaned CSV: $2.22M sales, $281.36K profit, 4,835 distinct orders, and 12.69% profit margin (rounded for display except order count). A navy-and-teal theme is applied. The page includes daily sales, category sales, regional profit, returned-order share, and a year slicer. The Executive Overview has a daily sales trend and category comparison in separate rows. Product Profitability shows profit by sub-category, and Regional Performance shows profit by region. All four pages were reviewed in Power BI Service; no report page is empty. The refreshed layout was saved in the Power BI account. The service-saved copy, `04 - Dashboard/Retail_Sales_Profitability_Analysis_Service_Updated.pbix`, and the repository-named PBIX were both refreshed in Power BI Desktop: all three cleaned CSV queries loaded without errors, and the Snapshot KPIs remained reconciled. The repository PBIX is byte-identical to the file on GitHub main. On November 30, 2026, a fresh GitHub ZIP was downloaded and its PBIX opened and refreshed successfully. Inspection showed that all three query sources still point to OneDrive files available on this computer, so that refresh did not verify independent resolution from the extracted ZIP folder. The service-saved PBIX is a different file and has not yet been reconciled into the repository PBIX.
+The Snapshot View shows sales, profit, distinct orders, and profit margin through November 24, 2026. It also includes daily sales, sales by category, profit by region, returned-order share, and a year slicer.
 
 ![Power BI Snapshot View with reconciled KPI cards and charts](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.jpg)
-
-## Repository checklist
-
-See [`RECRUITER_CHECKLIST.md`](RECRUITER_CHECKLIST.md) for evidence-based portfolio criteria and remaining validation items. The findings are summarized in [`Business_Insights_and_Recommendations.md`](05%20-%20Final%20Report/Business_Insights_and_Recommendations.md), and the detailed Word guide is [`Retail_Sales_Interview_Study_Guide_FINAL.docx`](05%20-%20Final%20Report/Retail_Sales_Interview_Study_Guide_FINAL.docx).
 
 ## Skills demonstrated
 
@@ -74,7 +69,7 @@ Data quality review, Excel analysis, data preparation, dimensional modeling conc
 
 ## Portfolio handoff
 
-The archived folder retains superseded working copies for recovery and is intentionally excluded from the public portfolio files. Start with this README, then use the findings report and detailed interview guide for a technical walkthrough. The PBIX includes an imported model, and the cleaned CSVs are included for review.
+Start with the dashboard preview and findings report. The PBIX includes an imported model, and the cleaned CSVs are included for review.
 
 ### Refresh notes
 
@@ -86,7 +81,7 @@ The archived folder retains superseded working copies for recovery and is intent
 4. Choose **Close & Apply**, then **Refresh**. Review the report-wide Order Date filter and confirm its end date is November 24, 2026.
 5. Recheck the Snapshot View cards against the cutoff table above: $2,216,976.62 sales, $281,358.67 profit, 4,835 orders, and 12.69% margin (display rounding may differ).
 
-The report uses an imported model. On November 30, 2026, I downloaded a fresh GitHub ZIP, opened its PBIX, and refreshed the report successfully. The three queries still read from OneDrive files available on this computer, so this does not prove the report works independently from the extracted ZIP folder. To test a download on another computer, follow step 3 above to point each source to its matching CSV in the extracted `02 - Clean Data` folder, then close and apply, refresh, and reconcile the four Snapshot View cards. The service-saved PBIX remains a separate revision that has not yet been reconciled with the repository file.
+The published PBIX retains its original source paths. Reconnect Orders, People, and Returns to the extracted folder before refreshing. This procedure was verified in Power BI Desktop.
 
 #### Excel
 

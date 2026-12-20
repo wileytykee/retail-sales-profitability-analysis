@@ -12,6 +12,8 @@ Where does the business generate sales and profit, and which product or regional
 
 ## Project contents
 
+* [Tables margin deep dive](06%20-%20Margin%20Deep%20Dive/README.md): margin by region and discount band, plus a prioritized investigation.
+
 - [Power BI dashboard preview](04%20-%20Dashboard/Retail_Sales_Profitability_Snapshot.jpg)
 - [Findings report](05%20-%20Final%20Report/Retail_Sales_Analysis_Report_2026-11-29_FINAL.docx) and [business recommendations](05%20-%20Final%20Report/Business_Insights_and_Recommendations.md)
 - [Data cleaning and validation notes](02%20-%20Clean%20Data/Cleaning_Decisions.md)
